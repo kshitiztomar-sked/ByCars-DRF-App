@@ -21,7 +21,7 @@ class CarsModelViewset(viewsets.ModelViewSet):
     filterset_fields = ['brand','starting_price','car_type']
     authentication_classes = [BasicAuthentication]
     permission_classes = [IsAuthenticated]
-    pagination_class = [CustomPagination]
+    pagination_class = CustomPagination
     
 class BrandModelViewset(viewsets.ModelViewSet):
     queryset = Brands.objects.all()
@@ -32,7 +32,7 @@ class BrandModelViewset(viewsets.ModelViewSet):
     search_fields = ['brandname', 'modelname', 'features']
     ordering_fields = ['price', 'launch_year', 'brandname']
     authentication_classes = [BasicAuthentication]
-    pagination_class = [CustomPagination]
+    pagination_class = CustomPagination
     
     
 
